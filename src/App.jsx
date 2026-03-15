@@ -7,7 +7,6 @@ function App() {
 
   return (
     <>
-      <h1>Forms</h1>
       <DriverList />
     </>
   );
