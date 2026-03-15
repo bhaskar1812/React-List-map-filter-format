@@ -1,6 +1,5 @@
 import { useState, useEffect, use } from 'react';
 import './App.css';
-// import Contacts from './Contacts';
 const list = [
   {
     id: 4,
@@ -62,12 +61,7 @@ const list = [
 
 function DriverList() {
   const [query, setQuery] = useState('');
-  // const [visited, setVisited] = useState(Boolean);
-  // const unique = [
-  //   ...new Map(list.map((item) => [JSON.stringify(item), item])).values(),
-  // ];
-  //console.log('xxxxxxxxx', unique);
-
+  
   const cap = (str) => str.charAt(0).toUpperCase() + str.slice(1).toLowerCase();
 
   const filterList = list
